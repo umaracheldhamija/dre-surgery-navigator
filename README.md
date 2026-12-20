@@ -1,57 +1,43 @@
-# DRE Surgery Navigator (working name)
+# DRE Surgery Navigator
 
-DRE = Drug Resistant Epilepsy
-
-A family-facing web platform for a proposed pilot study on access to epilepsy surgery for children with drug-resistant epilepsy (DRE). It helps parents understand surgery and the evaluation steps, records the barriers they face, and connects interested families to specialist evaluation at a Level IV NAEC epilepsy center.
+A family-facing web platform to help children with **drug-resistant epilepsy (DRE)** get evaluated for epilepsy surgery. It explains surgery and the evaluation steps in plain language, captures the barriers families face, and connects interested families with a specialist epilepsy center. It's being designed for a proposed pilot study.
 
 ## Who it's for
 
-- **Parents and caregivers** of children with DRE (primary). English and Spanish first, more languages later.
-- **Study social worker / navigator** (secondary). Sees who asked for help and what is in their way.
-- **Study lead (neurosurgery)**. Reviews and approves all clinical content.
+- **Parents and caregivers** of children with DRE, in English and Spanish to start.
+- **A study navigator (social worker)**, who sees which families asked for help and what's in their way.
+- **The clinical lead**, who reviews and approves all medical content.
 
-## What the full platform should do
+## What it does
 
-1. **Learn:** plain-language education on epilepsy surgery and the evaluation steps, shaped by where the family is now.
-2. **Tell us:** the study questionnaire (surgical counseling received, treatment knowledge, place in the care pathway, barriers such as insurance, transport, distance, language, health literacy and care coordination).
-3. **Next steps:** a personal checklist and a way to ask the navigator for help with referral. Never a candidacy verdict.
+1. **Learn:** plain-language education on epilepsy surgery and the evaluation steps, shaped by where the family is in the process.
+2. **Tell us:** a short questionnaire about counseling received, treatment knowledge, and barriers such as insurance, transport, distance, language, health literacy and care coordination.
+3. **Next steps:** a personal checklist and a way to ask the navigator for help with a referral. It never tells a family whether their child is a candidate.
 4. **Staff view:** requests, barriers and follow-up status for the navigator.
 
-## This phase: clickable prototype
+## The prototype
 
-- **Goal:** a prototype the study lead can click through and comment on.
-- **Tool:** Figma Make (fast, clickable, shareable to one person by email).
-- **In scope:** parent flow in English and Spanish, 2 to 3 staff screens, placeholder clinical content.
-- **Out of scope:** real data, accounts, a database, live referrals, final translations.
+A clickable prototype in code (**React + TypeScript + Vite**) covering the parent flow in English and Spanish and the navigator's staff screens. Everything in it is **fake data**.
 
-## Privacy, IRB and HIPAA
+```bash
+cd prototype
+npm install
+npm run dev
+```
 
-- The prototype uses **fake data only**. No real patient or family information goes into Figma, GitHub or any AI tool.
-- The real platform will collect research data about children. It needs IRB approval, a consent design approved by the IRB, and a HIPAA-compliant data store chosen with the study lead's institution. Those decisions belong to the study lead and the IRB.
-- Every clinical statement is a placeholder until the study lead approves it.
-- Spanish copy in the prototype is a draft. Real use needs a qualified medical translator.
-- Before any portfolio use: the study lead's permission, and institution names removed.
+## Designing for privacy
+
+- No real patient or family information goes into the prototype, GitHub or any AI tool.
+- The real platform will need IRB approval, an IRB-approved consent flow and a HIPAA-compliant data store.
+- All clinical content is placeholder until the clinical lead approves it, and Spanish copy will go to a qualified medical translator.
 
 ## Repo structure
 
 ```
-docs/
-  screen-map.md          parent and staff screens
-  content-outline.md     all copy, with clinical review flags
-  figma-make-prompt.md   prompt used to generate the prototype
-  decisions.md           design decisions and why
-design/                  exports and prototype links
-prototype/               later: code, if we move past Figma Make
+docs/        screen map, content outline, design references, and the prompt behind the first draft
+prototype/   the clickable React + TypeScript prototype
 ```
-
-## Open questions
-
-- Does the study lead want the prototype for the funding application itself, or for after funding?
-- Can parents read the education content before consenting to the study?
-- Which evaluation steps and wait times should the timeline show?
-- Will the navigator contact families by phone, text or both?
-- Which data system will the institution require?
 
 ## Status
 
-Phase 1, drafting. WIP
+Early stage: the concept and a working prototype. The pilot study is pending funding and approval.
