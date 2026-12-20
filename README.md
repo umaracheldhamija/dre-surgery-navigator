@@ -1,6 +1,6 @@
 # DRE Surgery Navigator (working name)
 
-**Private.** Prototype phase. Do not share outside the study team.
+DRE = Drug Resistant Epilepsy
 
 A family-facing web platform for a proposed pilot study on access to epilepsy surgery for children with drug-resistant epilepsy (DRE). It helps parents understand surgery and the evaluation steps, records the barriers they face, and connects interested families to specialist evaluation at a Level IV NAEC epilepsy center.
 
@@ -44,15 +44,6 @@ design/                  exports and prototype links
 prototype/               later: code, if we move past Figma Make
 ```
 
-## Roadmap
-
-1. **Understand:** read the study plan, list questions for the study lead.
-2. **Prototype:** Figma Make, English and Spanish, fake data.
-3. **Feedback:** share with the study lead, revise.
-4. **Test:** quick tests with a few parents or navigators, only as the study lead and IRB allow.
-5. **Build (if funded):** coded app, approved data capture, certified translation.
-6. **Case study:** portfolio write-up, with permission.
-
 ## Open questions
 
 - Does the study lead want the prototype for the funding application itself, or for after funding?
@@ -63,4 +54,4 @@ prototype/               later: code, if we move past Figma Make
 
 ## Status
 
-Phase 1, drafting. Nothing built yet.
+Phase 1, drafting. WIP
